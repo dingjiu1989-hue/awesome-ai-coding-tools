@@ -18,6 +18,7 @@ A curated list of AI-powered coding assistants, prompt engineering resources, an
 - [Claude Code](https://claude.ai/code) - Anthropic's CLI coding agent. Terminal-native, excellent for large codebases and complex refactoring.
 - [Windsurf](https://codeium.com/windsurf) - Codeium's AI IDE with Cascade agent for multi-step coding workflows.
 - [Aider](https://aider.chat) - Open-source AI pair programming in your terminal. Works with any LLM.
+- [Roblox GUI Maker](https://robloxguimaker.dev/) - Prompt-based Roblox Studio GUI generator for ScreenGui-style layouts and Lua starter code.
 
 ## Prompt Engineering
 
