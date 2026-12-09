@@ -29,6 +29,7 @@ A curated list of AI-powered coding assistants, prompt engineering resources, an
 
 - [Claude Code](https://claude.ai/code) - Anthropic's terminal-native coding agent. Understands entire codebases, runs commands, edits files.
 - [Warp](https://www.warp.dev) - Modern terminal with AI-powered command autocomplete and agent mode.
+- [ProPR](https://github.com/integry/propr) - Runs coding agents in parallel in separate Docker containers and Git worktrees to turn labeled GitHub issues into reviewable pull requests.
 - [Shell-GPT](https://github.com/TheR1D/shell_gpt) - GPT in your terminal. Generate shell commands, explain errors, and write scripts.
 
 ## AI for Code Review
